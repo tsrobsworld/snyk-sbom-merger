@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.env
+merged-sbom.json
+*-sbom.json
+*-sbom-*.json
+.venv/
+venv/
